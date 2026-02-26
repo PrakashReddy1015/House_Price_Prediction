@@ -1,0 +1,127 @@
+#House Price Prediction using Machine Learning
+
+##Project Overview
+
+This project focuses on predicting house prices based on various features such as area, number of bedrooms, bathrooms, stories, parking availability, and amenities like air conditioning and furnishing status.
+
+The goal is not only to predict house prices but also to understand how regression models work, how to evaluate them properly, and how different regression techniques behave on the same dataset.
+
+---
+
+##Problem Statement
+
+Given historical housing data, build a machine learning model that can predict the price of a house based on its features.
+
+This is a regression problem because the target variable (price) is a continuous numerical value.
+
+---
+
+##Dataset
+
+* Source: Housing dataset (`Housing.csv`)
+* Target variable: `price`
+* Features include:
+
+  * Numerical: area, bedrooms, bathrooms, stories, parking
+  * Categorical: mainroad, guestroom, basement, hotwaterheating, airconditioning, prefarea, furnishingstatus
+
+
+#Libraries Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Scikit-learn
+
+
+#Project Workflow
+
+##Data Loading
+
+* Loaded the dataset using Pandas
+* Inspected structure, columns, and data types
+
+##Exploratory Data Analysis (EDA)
+
+* Checked for missing values
+* Reviewed data distributions and summary statistics
+* Verified correctness of data types
+
+##Feature & Target Separation
+
+* Target (`y`): `price`
+* Features (`X`): all other columns
+
+##Encoding Categorical Variables
+
+* Applied One-Hot Encoding to convert categorical features into numerical format
+* Ensured model compatibility
+
+###Feature Scaling
+
+* Used StandardScaler
+* Important for linear models and regularization techniques
+
+##Model Training
+
+Trained and evaluated the following regression models:
+
+* Linear Regression
+* Ridge Regression
+* Lasso Regression
+
+###Model Evaluation
+
+Used standard regression metrics:
+
+* MAE (Mean Absolute Error)
+* RMSE (Root Mean Squared Error)
+* R² Score
+
+Also visualized:
+
+* Actual vs Predicted Prices scatter plot
+
+###Real-World Prediction
+
+* Created a new sample house input
+* Predicted its price using the trained model
+* Output shown in currency value
+
+
+
+##Evaluation Metrics Explained
+
+* MAE: Average absolute error in predictions
+* RMSE: Penalizes large prediction errors more heavily
+* R² Score: Indicates how much variance in house prices the model explains
+
+An R² score around 0.65 indicates the model explains ~65% of the price variation, which is reasonable for real-world housing data.
+
+
+
+##Visualization
+
+The Actual vs Predicted Price plot helps visually assess model performance:
+
+* Points close to the diagonal indicate good predictions
+* Spread around the line shows prediction errors
+* Higher variance at expensive houses highlights real-world complexity
+
+
+##Key Outcomes
+
+* Built an end-to-end regression pipeline
+* Learned how to:
+
+  * Prepare data for regression
+  * Apply and compare multiple regression models
+  * Evaluate predictions using correct metrics
+* Successfully predicted house prices for new unseen data
+
+
+
+
+
+
